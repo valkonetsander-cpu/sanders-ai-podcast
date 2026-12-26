@@ -99,8 +99,8 @@ def bouw():
   <description>{x(OVER)}</description>
   <language>nl</language>
   <itunes:author>{NAAM}</itunes:author>
-  <itunes:image href="{BASIS}cover.jpg"/>
-  <image><url>{BASIS}cover.jpg</url><title>{NAAM}</title><link>{BASIS}</link></image>
+  <itunes:image href="{BASIS}logo-uil.jpg"/>
+  <image><url>{BASIS}logo-uil.jpg</url><title>{NAAM}</title><link>{BASIS}</link></image>
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
@@ -115,10 +115,10 @@ def bouw():
     (HIER / "index.html").write_text(f"""<!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{NAAM}</title><link rel="alternate" type="application/rss+xml" title="{NAAM}" href="feed.xml">
-<style>body{{font:17px/1.55 system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:1.5rem;background:#101b33;color:#f3ecdc}}
-a{{color:#f5c46b}}header img{{width:9rem;border-radius:1rem}}audio{{width:100%;margin:.6rem 0}}
-article{{border-top:1px solid #34425f;padding:1rem 0}}h2{{font-size:1.15rem;margin:0}}code{{word-break:break-all}}</style></head>
-<body><header><img src="cover.jpg" alt=""><h1>{NAAM}</h1><p>{escape(OVER)}</p>
+<style>body{{font:17px/1.55 system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:1.5rem;background:#0d0d12;color:#fff6e6}}
+a{{color:#ffd21f}}header img{{width:9rem;border-radius:1rem}}audio{{width:100%;margin:.6rem 0}}
+article{{border-top:1px solid #2c2c3a;padding:1rem 0}}h2{{font-size:1.15rem;margin:0}}code{{word-break:break-all}}</style></head>
+<body><header><img src="logo-uil.jpg" alt=""><h1>{NAAM}</h1><p>{escape(OVER)}</p>
 <p>Volgen in je podcastapp via deze link:<br><code>{BASIS}feed.xml</code></p></header>
 {blokken}</body></html>
 """, "utf-8")

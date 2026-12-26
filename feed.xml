@@ -7,8 +7,8 @@
   <description>Elke dag een Nederlandse aflevering over nieuws, wetenschap, technologie, economie, geschiedenis en af en toe iets onverwachts. Geschreven en ingesproken door AI, met bronnen per aflevering.</description>
   <language>nl</language>
   <itunes:author>Sanders AI Podcast</itunes:author>
-  <itunes:image href="https://valkonetsander-cpu.github.io/sanders-ai-podcast/cover.jpg"/>
-  <image><url>https://valkonetsander-cpu.github.io/sanders-ai-podcast/cover.jpg</url><title>Sanders AI Podcast</title><link>https://valkonetsander-cpu.github.io/sanders-ai-podcast/</link></image>
+  <itunes:image href="https://valkonetsander-cpu.github.io/sanders-ai-podcast/logo-uil.jpg"/>
+  <image><url>https://valkonetsander-cpu.github.io/sanders-ai-podcast/logo-uil.jpg</url><title>Sanders AI Podcast</title><link>https://valkonetsander-cpu.github.io/sanders-ai-podcast/</link></image>
   <itunes:category text="Education"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
