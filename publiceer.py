@@ -22,7 +22,7 @@ HIER = pathlib.Path(__file__).resolve().parent
 BASIS = "https://valkonetsander-cpu.github.io/sanders-ai-podcast/"
 NAAM = "Sanders AI Podcast"
 OVER = ("Elke dag een Nederlandse aflevering over nieuws, wetenschap, technologie, economie, "
-        "geschiedenis en af en toe iets onverwachts. Geschreven en ingesproken door AI, met bronnen per aflevering.")
+        "geschiedenis en af en toe iets onverwachts. Geschreven en ingesproken door AI, met opening en slot door Sander zelf. Bronnen staan bij elke aflevering.")
 MAX_AFLEVERINGEN = 60
 LIJST = HIER / "afleveringen.json"
 TZ = ZoneInfo("Europe/Amsterdam")
