@@ -1,1 +1,90 @@
-[]
+[
+ {
+  "datum": "2026-12-26",
+  "titel": "Testaflevering: het nieuws van tweede kerstdag",
+  "samenvatting": "Een korte testaflevering van twee minuten met het nieuws van zaterdag 26 december 2026: Oekraïne, Congo, Peru, stoppen met vapen en de Nederlandse economie.",
+  "stukken": [
+   {
+    "titel": "Aanval op Kyiv na het kerstbestand",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "AP via US News, 26 december 2026",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13"
+     },
+     {
+      "titel": "Reuters via US News, 26 december 2026",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-25/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire"
+     },
+     {
+      "titel": "ABC News Australië, 26 december 2026",
+      "url": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256"
+     }
+    ]
+   },
+   {
+    "titel": "Ebola in Congo",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "The Irish Times, 26 december 2026",
+      "url": "https://www.irishtimes.com/world/africa/2026/12/26/ebola-outbreak-death-toll-tops-7000-in-congo/"
+     },
+     {
+      "titel": "ABC News, 26 december 2026",
+      "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347"
+     }
+    ]
+   },
+   {
+    "titel": "Modderstroom in Peru",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "Malay Mail, 26 december 2026",
+      "url": "https://www.malaymail.com/news/world/2026/12/26/peru-mudslide-death-toll-climbs-to-73-with-60-still-missing-as-heavy-rain-hampers-rescuers/248525"
+     },
+     {
+      "titel": "France 24, 24 december 2026",
+      "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru"
+     }
+    ]
+   },
+   {
+    "titel": "Meer jongeren zoeken hulp om te stoppen met vapen",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "NOS, 26 december 2026 (op basis van RTL Nieuws)",
+      "url": "https://nos.nl/artikel/2645392-aantal-jongeren-dat-hulp-zoekt-om-te-stoppen-met-vapen-sterk-gestegen"
+     },
+     {
+      "titel": "Dagblad070, 26 december 2026",
+      "url": "https://dagblad070.nl/landelijk/recordaantal-jongeren-zoekt-hulp-om-af-te-kicken-van-vapen"
+     }
+    ]
+   },
+   {
+    "titel": "Economie en beurs",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "CBS, 24 december 2026",
+      "url": "https://www.cbs.nl/nl-nl/nieuws/2026/52/economie-groeit-met-0-7-procent-in-derde-kwartaal-2026"
+     },
+     {
+      "titel": "WNL, 24 december 2026",
+      "url": "https://wnl.tv/2026/12/24/nederlandse-economie-groeit-met-07-procent-in-derde-kwartaal"
+     },
+     {
+      "titel": "De Aandeelhouder, 26 december 2026",
+      "url": "https://www.deaandeelhouder.nl/nieuws/2026/12/26/aex-stijgt-door-in-verkorte-kerstweek/"
+     }
+    ]
+   }
+  ],
+  "seconden": 133,
+  "bytes": 1063450,
+  "gepubliceerd": "2026-12-26T14:51:28+01:00"
+ }
+]
