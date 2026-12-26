@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Sanders AI Podcast</title>
+  <link>https://valkonetsander-cpu.github.io/sanders-ai-podcast/</link>
+  <atom:link href="https://valkonetsander-cpu.github.io/sanders-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Elke dag een Nederlandse aflevering over nieuws, wetenschap, technologie, economie, geschiedenis en af en toe iets onverwachts. Geschreven en ingesproken door AI, met bronnen per aflevering.</description>
+  <language>nl</language>
+  <itunes:author>Sanders AI Podcast</itunes:author>
+  <itunes:image href="https://valkonetsander-cpu.github.io/sanders-ai-podcast/cover.jpg"/>
+  <image><url>https://valkonetsander-cpu.github.io/sanders-ai-podcast/cover.jpg</url><title>Sanders AI Podcast</title><link>https://valkonetsander-cpu.github.io/sanders-ai-podcast/</link></image>
+  <itunes:category text="Education"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+ </channel>
+</rss>
