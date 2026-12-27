@@ -1,5 +1,175 @@
 [
  {
+  "datum": "2026-12-27",
+  "titel": "AI en het raadsel van Riemann, de belofte aan Cuba en de Top 2000",
+  "samenvatting": "Na het nieuws drie verhalen: hoe AI een wiskundig raadsel van 167 jaar oud lijkt te hebben opgelost, of Amerika ooit beloofde Cuba niet aan te vallen, en waarom de muziek uit je tienerjaren zo lang blijft hangen.",
+  "stukken": [
+   {
+    "titel": "Het nieuws van 26 en 27 december",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "NOS, tankvliegtuigen naar Florida, 27 december 2026",
+      "url": "https://nos.nl/artikel/2645449-vs-verplaatst-militaire-tankvliegtuigen-naar-florida-dichter-bij-cuba"
+     },
+     {
+      "titel": "AFP via The Korea Times, vliegtuigen bij Cuba, 27 december 2026",
+      "url": "https://www.koreatimes.co.kr/world/20261227/wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis"
+     },
+     {
+      "titel": "NOS, Israël en Hezbollah, 26 december 2026",
+      "url": "https://nos.nl/artikel/2645444-israel-bombardeert-gaza-en-libanon-meldt-aanval-op-hezbollah-kopstuk"
+     },
+     {
+      "titel": "Axios, Israël en Hezbollah, 26 december 2026",
+      "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
+     },
+     {
+      "titel": "NOS, Tsjaad, 26 december 2026",
+      "url": "https://nos.nl/artikel/2645393-honderden-doden-bij-vijf-uur-durend-gevecht-na-aanval-boko-haram-op-leger-tsjaad"
+     },
+     {
+      "titel": "Al Jazeera, Tsjaad, 26 december 2026",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+     },
+     {
+      "titel": "NOS, gijzeling Nijmegen, 26 december 2026",
+      "url": "https://nos.nl/artikel/2645400-gijzelnemers-pompekliniek-zijn-tbs-ers-van-52-en-38-jaar-raakten-allebei-gewond"
+     },
+     {
+      "titel": "NU.nl, gijzeling Nijmegen, 26 december 2026",
+      "url": "https://www.nu.nl/binnenland/6421013/gijzeling-beeindigd-in-tbs-kliniek-nijmegen-twee-mensen-aangehouden.html"
+     },
+     {
+      "titel": "Reuters via Onmanorama, chipwet, 26 december 2026",
+      "url": "https://www.onmanorama.com/news/world/2026/12/26/us-export-controls-microchip-legislation.html"
+     },
+     {
+      "titel": "AFP via eNCA, chipwet, 26 december 2026",
+      "url": "https://www.enca.com/business/china-vows-retaliate-against-us-chip-export-controls"
+     },
+     {
+      "titel": "Weeronline, warme kerst, 26 december 2026",
+      "url": "https://www.weeronline.nl/nieuws/26-12-2026-kerst-op-een-na-warmste-ooit-gemeten"
+     },
+     {
+      "titel": "NOS, warme kerst, 26 december 2026",
+      "url": "https://nos.nl/artikel/2645447-uitzonderlijk-warme-kerst-alleen-2015-was-nog-zachter"
+     }
+    ]
+   },
+   {
+    "titel": "AI kraakt een raadsel van 167 jaar oud",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "Lean FRO en Mathlib Initiative, verklaring over de controle van het bewijs, 21 november 2026",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+     },
+     {
+      "titel": "Terence Tao, blog, 20 november 2026",
+      "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
+     },
+     {
+      "titel": "Quanta Magazine, over het Riemann-bewijs, 20 november 2026",
+      "url": "https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/"
+     },
+     {
+      "titel": "Quanta Magazine, over de 377 oplossingen van OpenAI, 6 oktober 2026",
+      "url": "https://www.quantamagazine.org/updates/transformation/deluge-of-377-openai-proofs-bewilders-the-math-world/"
+     },
+     {
+      "titel": "Quanta Magazine, over stromingsvergelijkingen, 8 september 2026",
+      "url": "https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/"
+     },
+     {
+      "titel": "Quanta Magazine, over de claim van 19 december, 21 december 2026",
+      "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/"
+     },
+     {
+      "titel": "Quanta Magazine, over de toekomst van het vak, 5 oktober 2026",
+      "url": "https://www.quantamagazine.org/is-ai-the-end-of-math-as-we-know-it-20261005/"
+     },
+     {
+      "titel": "Xinhua via China Daily, over de doorbraak van het jaar van Science, 18 december 2026",
+      "url": "https://www.chinadaily.com.cn/a/202612/18/WS6b244ff5e4b03ebf851a2f54.html"
+     },
+     {
+      "titel": "Euronews, wat betekent het bewijs, 23 november 2026",
+      "url": "https://www.euronews.com/2026/11/23/ai-just-cracked-the-biggest-maths-problem-of-all-time-what-does-it-mean"
+     },
+     {
+      "titel": "Wikipedia, Riemann hypothesis (stand december 2026)",
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis"
+     }
+    ]
+   },
+   {
+    "titel": "De belofte aan Cuba die nooit op papier kwam",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "Archief Amerikaanse regering (FRUS), memo van Kissinger aan Nixon met de brieven uit 1962, augustus 1970",
+      "url": "https://history.state.gov/historicaldocuments/frus1969-76v12/d194"
+     },
+     {
+      "titel": "Office of the Historian, The Cuban Missile Crisis, October 1962",
+      "url": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+     },
+     {
+      "titel": "AP via The Spokesman-Review, vrijgegeven stukken over de belofte, 6 april 1997",
+      "url": "https://www.spokesman.com/stories/1997/apr/06/papers-show-missile-crisis-never-formally"
+     },
+     {
+      "titel": "Verenigde Naties Genève, mensenrechtenchef over Cuba, juni 2026",
+      "url": "https://www.ungeneva.org/en/news-media/news/2026/06/119419/children-are-dying-us-sanctions-push-cuba-brink-warns-un-human"
+     },
+     {
+      "titel": "ABC News Australië, militaire vliegtuigen bij Cuba, 27 december 2026",
+      "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838"
+     },
+     {
+      "titel": "NOS, tankvliegtuigen naar Florida, 27 december 2026",
+      "url": "https://nos.nl/artikel/2645449-vs-verplaatst-militaire-tankvliegtuigen-naar-florida-dichter-bij-cuba"
+     }
+    ]
+   },
+   {
+    "titel": "Waarom de muziek uit je tienerjaren blijft hangen",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "Renwick en Woolhouse, Psychology of Music, 2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10357890"
+     },
+     {
+      "titel": "Krumhansl, Frontiers in Psychology, 2017",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380754"
+     },
+     {
+      "titel": "Universiteit van Jyväskylä, over het onderzoek van Burunat en collega's, 17 oktober 2025",
+      "url": "https://www.jyu.fi/en/news/global-study-shows-why-the-songs-from-our-teens-leave-a-lasting-mark-on-us"
+     },
+     {
+      "titel": "VPRO 3voor12, cijfers over 27 edities Top 2000, 18 december 2025",
+      "url": "https://3voor12.vpro.nl/artikelen/hoe-op-slot-zit-de-top-2000-nu-eigenlijk-de-2025-editie"
+     },
+     {
+      "titel": "NPO Radio 2, de top 10 van 2026, december 2026",
+      "url": "https://www.nporadio2.nl/nieuws/top2000/863f9980-b7c1-42e8-aa02-e8cba4dd074e/dit-is-de-top-10-van-de-npo-radio-2-top-2000-van-2026"
+     },
+     {
+      "titel": "Wikipedia, Top 2000 (geschiedenis)",
+      "url": "https://en.wikipedia.org/wiki/Top_2000"
+     }
+    ]
+   }
+  ],
+  "seconden": 816,
+  "bytes": 6528912,
+  "gepubliceerd": "2026-12-27T05:53:28+01:00"
+ },
+ {
   "datum": "2026-12-26",
   "titel": "Testaflevering: het nieuws van tweede kerstdag",
   "samenvatting": "Een korte testaflevering van twee minuten met het nieuws van zaterdag 26 december 2026: Oekraïne, Congo, Peru, stoppen met vapen en de Nederlandse economie.",
