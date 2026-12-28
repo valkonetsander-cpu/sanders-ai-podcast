@@ -1,5 +1,174 @@
 [
  {
+  "datum": "2026-12-28",
+  "titel": "Goud, het geheim van de paling en kluis 212 (verhaal)",
+  "samenvatting": "Na het nieuws: waarom goud dit jaar flink daalde terwijl centrale banken het bleven kopen, en waarom nog niemand heeft gezien hoe een paling zich voortplant. Tot slot een verzonnen verhaal over een stationskluis die niemand mag openen.",
+  "stukken": [
+   {
+    "titel": "Het nieuws van 26 en 27 december",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "Fox Business, Trump tekent chipwet niet, 27 december 2026",
+      "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties"
+     },
+     {
+      "titel": "ABC7 Amarillo, chipwet en bondgenoten, 27 december 2026",
+      "url": "https://abc7amarillo.com/newsletter-daily/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect"
+     },
+     {
+      "titel": "Al Jazeera, verkiezingen Servië, 27 december 2026",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+     },
+     {
+      "titel": "New Union Post, verkiezingen Servië, 27 december 2026",
+      "url": "https://newunionpost.eu/2026/12/27/serbia-presidential-election-saicic/"
+     },
+     {
+      "titel": "Al Jazeera, raketbrokstukken Riyad, 26 december 2026",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies"
+     },
+     {
+      "titel": "AP via PBS NewsHour, gedrang in Kameroen, 27 december 2026",
+      "url": "https://www.pbs.org/newshour/world/at-least-21-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon"
+     },
+     {
+      "titel": "Morning Star, wereldnieuws in het kort (Riyad en Kameroen), 27 december 2026",
+      "url": "https://morningstaronline.co.uk/article/world-brief-december-27"
+     },
+     {
+      "titel": "Security.NL, datalek verzekeraars, 26 december 2026",
+      "url": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek"
+     },
+     {
+      "titel": "VVP, datalek verzekeraars, 26 december 2026",
+      "url": "https://vvponline.nl/nieuws/datalek-bij-leverancier-verzekeraars/"
+     },
+     {
+      "titel": "Heusden.nieuws.nl, politie en vuurwerkverbod, 27 december 2026",
+      "url": "https://heusden.nieuws.nl/nieuws/politie-verwacht-verzet-tegen-vuurwerkverbod-en-zet-extra-agenten-in"
+     },
+     {
+      "titel": "Omroep Brabant, vuurwerkverbod en meldkamer, 27 december 2026",
+      "url": "https://www.omroepbrabant.nl/nieuws/6041023/ondanks-vuurwerkverbod-houdt-brandweer-rekening-met-drukte-in-meldkamer"
+     },
+     {
+      "titel": "VEB, beursnieuws en beursagenda, 24 en 25 december 2026",
+      "url": "https://www.veb.net/beurs/beursnieuws/"
+     },
+     {
+      "titel": "De Belegger, liveblog, 25 december 2026",
+      "url": "https://www.debelegger.nl/liveblog/2026-12-25"
+     }
+    ]
+   },
+   {
+    "titel": "Goud: de verzekering die dit jaar geld kostte",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "World Gold Council, persbericht derde kwartaal, 3 november 2026",
+      "url": "https://www.gold.org/news-and-events/press-releases/central-bank-buying-and-etf-inflows-support-gold-demand-q3/"
+     },
+     {
+      "titel": "World Gold Council, aankopen centrale banken in oktober, 3 december 2026",
+      "url": "https://www.gold.org/goldhub/gold-focus/2026/12/central-bank-gold-buying-marches-october"
+     },
+     {
+      "titel": "Reuters via Kitco, goudprijs, 24 december 2026",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
+     },
+     {
+      "titel": "Trading Economics, goudprijs, 28 december 2026",
+      "url": "https://tradingeconomics.com/commodity/gold"
+     },
+     {
+      "titel": "Investing.com via Yahoo Finance, goud in 2025, 31 december 2025",
+      "url": "https://finance.yahoo.com/news/silver-150-rally-gold-64-125622169.html"
+     },
+     {
+      "titel": "IMF, Gold as International Reserves, januari 2023",
+      "url": "https://www.imf.org/en/publications/wp/issues/2023/01/27/gold-as-international-reserves-a-barbarous-relic-no-more-528089"
+     },
+     {
+      "titel": "De Nederlandsche Bank, goud, 2026",
+      "url": "https://www.dnb.nl/over-ons/goud/"
+     },
+     {
+      "titel": "De Nederlandsche Bank, persbericht verplaatsing goud, 2 september 2026",
+      "url": "https://www.dnb.nl/algemeen-nieuws/persbericht-2026/dnb-verbetert-verhandelbaarheid-goudvoorraad/"
+     },
+     {
+      "titel": "Erb en Harvey, The Golden Dilemma, NBER, 2013",
+      "url": "https://www.nber.org/papers/w18706"
+     },
+     {
+      "titel": "LBMA Alchemist, goudprijs en inflatie toen en nu, 2025",
+      "url": "https://www.lbma.org.uk/alchemist/issue-118/echoes-of-the-80s-gold-prices-and-inflation-then-and-now"
+     },
+     {
+      "titel": "Britse rekenkamer (NAO), verkoop van Brits goud, 12 januari 2001",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2001/01/000186.pdf"
+     }
+    ]
+   },
+   {
+    "titel": "Het geheim van de paling",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "Wright e.a., Scientific Reports, 13 oktober 2022",
+      "url": "https://www.nature.com/articles/s41598-022-19248-8"
+     },
+     {
+      "titel": "Britse overheid, persbericht palingonderzoek, oktober 2022",
+      "url": "https://www.gov.uk/government/news/ancient-mystery-of-european-eel-migration-unravelled-to-help-combat-decline-of-critically-endangered-species"
+     },
+     {
+      "titel": "Palstra en Van den Thillart (Leiden), zwemproeven met palingen, 2010",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2923712"
+     },
+     {
+      "titel": "Wageningen University & Research, paling, 4 juni 2025",
+      "url": "https://www.wur.nl/nl/longread/we-willen-eigenlijk-het-hoofd-van-de-paling-kruipen"
+     },
+     {
+      "titel": "Wageningen University & Research, gekweekte glasaal, 13 augustus 2025",
+      "url": "https://www.wur.nl/nl/longread/de-heilige-graal-van-de-gekweekte-glasaal"
+     },
+     {
+      "titel": "Wageningen University & Research, palingobstakels, 21 augustus 2025",
+      "url": "https://www.wur.nl/nl/longread/palingobstakels"
+     },
+     {
+      "titel": "Zweedse landbouwuniversiteit SLU, expeditie Sargassozee, 9 april 2026",
+      "url": "https://www.slu.se/en/news/2026/04/pa-jakt-efter-alens-hemligheter-mitt-ute-i-sargassohavet/"
+     },
+     {
+      "titel": "Universiteit Leiden, mysterie van de paling, 29 februari 2012",
+      "url": "https://www.universiteitleiden.nl/nieuws/2012/02/onderzoek-naar-het-mysterie-van-de-paling"
+     },
+     {
+      "titel": "History Today, Freud en Aristoteles over palingen",
+      "url": "https://www.historytoday.com/archive/natural-histories/sexual-eeling"
+     },
+     {
+      "titel": "Discover Wildlife, geschiedenis van het palingraadsel, 20 februari 2026",
+      "url": "https://www.discoverwildlife.com/animal-facts/fish/eel-reproduction-mystery"
+     }
+    ]
+   },
+   {
+    "titel": "Kluis 212",
+    "soort": "verzonnen verhaal",
+    "bronnen": []
+   }
+  ],
+  "seconden": 1002,
+  "bytes": 8014327,
+  "gepubliceerd": "2026-12-28T05:55:16+01:00"
+ },
+ {
   "datum": "2026-12-27",
   "titel": "AI en het raadsel van Riemann, de belofte aan Cuba en de Top 2000",
   "samenvatting": "Na het nieuws drie verhalen: hoe AI een wiskundig raadsel van 167 jaar oud lijkt te hebben opgelost, of Amerika ooit beloofde Cuba niet aan te vallen, en waarom de muziek uit je tienerjaren zo lang blijft hangen.",
