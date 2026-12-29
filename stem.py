@@ -30,11 +30,13 @@ if model not in MODELLEN or not 0 < len(blokken) <= MAX_BLOKKEN:
 
 for i, blok in enumerate(blokken):
     tekst, stijl = (blok, opdracht["stijl"]) if isinstance(blok, str) else (blok["tekst"], blok.get("stijl", opdracht["stijl"]))
-    prompt = ("Lees alleen de tekst onder TRANSCRIPT hardop voor. Lees de regieaanwijzingen niet voor.\n\n"
-              f"### REGIEAANWIJZINGEN\n{stijl}\n\n### TRANSCRIPT\n{tekst}")
-    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {
-        "responseModalities": ["AUDIO"],
-        "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": opdracht.get("stem", "Charon")}}}}}).encode()
+    # De stijl hoort in speech_metadata; in de tekst zelf wordt alles letterlijk voorgelezen.
+    inhoud = {"type": "text", "text": tekst}
+    if stijl:
+        inhoud["annotations"] = [{"type": "speech_metadata", "style": stijl}]
+    body = json.dumps({"model": model, "input": [{"type": "user_input", "content": [inhoud]}],
+                       "response_format": {"type": "audio"},
+                       "generation_config": {"speech_config": [{"voice": opdracht.get("stem", "Charon")}]}}).encode()
     r = {"blok": i, "tekens": len(tekst)}
     for poging in range(3):
         if verslag["aanvragen"] >= MAX_AANVRAGEN:
@@ -42,13 +44,15 @@ for i, blok in enumerate(blokken):
             break
         verslag["aanvragen"] += 1
         try:
-            q = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            q = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions",
                                        body, {"Content-Type": "application/json", "x-goog-api-key": sleutel})
             antwoord = json.load(urllib.request.urlopen(q, timeout=600))
-            d = antwoord["candidates"][0]["content"]["parts"][0]["inlineData"]
-            data = base64.b64decode(d["data"])
+            d = [c for stap in antwoord["steps"] for c in stap.get("content", []) if c.get("type") == "audio"]
+            data = base64.b64decode(d[0]["data"])
+            if len(d) > 1:
+                r["let_op"] = f"{len(d)} audiodelen, alleen het eerste bewaard"
             r.pop("fout", None)
-            r |= {"bestand": f"{i:02d}." + ("wav" if data[:4] == b"RIFF" else "pcm"), "soort": d.get("mimeType"), "bytes": len(data)}
+            r |= {"bestand": f"{i:02d}." + ("wav" if data[:4] == b"RIFF" else "pcm"), "soort": d[0].get("mime_type"), "bytes": len(data)}
             (uit / r["bestand"]).write_bytes(data)
             break
         except urllib.error.HTTPError as e:
