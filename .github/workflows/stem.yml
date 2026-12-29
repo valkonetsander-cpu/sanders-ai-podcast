@@ -1,0 +1,36 @@
+# Laat Gemini een tekst inspreken. Start alleen handmatig of via de podcasttaak (schrijfrechten nodig).
+name: Stem
+on:
+  workflow_dispatch:
+    inputs:
+      opdracht:
+        description: 'JSON: {"stem": "Charon", "stijl": "...", "blokken": ["...", "..."]}'
+        required: true
+        type: string
+      kenmerk:
+        description: Naam om de run terug te vinden
+        required: false
+        type: string
+run-name: Stem ${{ inputs.kenmerk }}
+permissions:
+  contents: read
+concurrency: stem
+jobs:
+  spreek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Inspreken
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPDRACHT: ${{ inputs.opdracht }}
+        run: python3 stem.py uit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stem
+          path: uit/
+          retention-days: 3
