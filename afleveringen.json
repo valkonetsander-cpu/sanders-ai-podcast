@@ -1,5 +1,179 @@
 [
  {
+  "datum": "2026-12-29",
+  "titel": "Een grens aan slimme AI (opinie), twee kerncentrales in Zeeland en Dinner for One",
+  "samenvatting": "Na het nieuws, met de Amerikaanse aanval op Cuba: waarom de topman van OpenAI een plafond wil voor hoe slim AI mag worden (opiniestuk van Sam Altman, met kritiek), en waarom stroom afvoeren het lastigste probleem is van de geplande kerncentrales in Terneuzen. Tot slot: hoe een onbekend Engels toneelstukje een Duitse oudejaarstraditie werd.",
+  "stukken": [
+   {
+    "titel": "Het nieuws van 28 december",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "NOS, liveblog aanval op Cuba, 28 december 2026",
+      "url": "https://nos.nl/liveblog/2645583-duizenden-cubanen-de-straat-op-spoedzitting-vn-veiligheidsraad"
+     },
+     {
+      "titel": "Al Jazeera, wat we weten over de aanval op Cuba, 28 december 2026",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+     },
+     {
+      "titel": "Rijksoverheid via OpenNieuwsbank, verklaring minister Berendsen over Cuba, 28 december 2026",
+      "url": "https://www.opennieuwsbank.nl/rijksoverheid/2026/12/28/statement-minister-berendsen-situatie-cuba"
+     },
+     {
+      "titel": "Morning Star, wereldnieuws in het kort (Finland), 28 december 2026",
+      "url": "https://morningstaronline.co.uk/article/world-brief-tuesday-december-29"
+     },
+     {
+      "titel": "Kyiv Independent, Poetin en de raket boven Finland, 28 december 2026",
+      "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+     },
+     {
+      "titel": "VEB, beursnieuws (slot Amsterdamse beurs), 28 december 2026",
+      "url": "https://www.veb.net/beurs/beursnieuws/"
+     },
+     {
+      "titel": "ANP via Nieuws.nl, chipbedrijven herstellen, 28 december 2026",
+      "url": "https://nieuws.nl/economie/chipbedrijven-tonen-herstel-in-hogere-aex-index"
+     },
+     {
+      "titel": "Reuters via Yahoo Finance, slot Wall Street, 28 december 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+     },
+     {
+      "titel": "Babypips, marktoverzicht (goud, bitcoin, olie), 28 december 2026",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+     },
+     {
+      "titel": "KNMI, klimaatstreepje 2026, 28 december 2026",
+      "url": "https://knmi.nl/over-het-knmi/nieuws/het-klimaatstreepje-kleurt-opnieuw-rood-voor-2026"
+     },
+     {
+      "titel": "Stadindex met NOS-bericht, 2026 bij warmste jaren, 28 december 2026",
+      "url": "https://stadindex.nl/nederland/3651686-opnieuw-een-van-de-warmste-jaren-ooit-gemeten-in-nederland-meldt-knmi"
+     },
+     {
+      "titel": "Binnenlands Bestuur, vuurwerkverbod en onderzoek VeiligheidNL, 28 december 2026",
+      "url": "https://www.binnenlandsbestuur.nl/bestuur-en-organisatie/vuurwerkverbod-biedt-geen-garantie-op-rustige-jaarwisseling"
+     }
+    ]
+   },
+   {
+    "titel": "Een plafond voor slimme computers (opinie)",
+    "soort": "opinie van Sam Altman",
+    "bronnen": [
+     {
+      "titel": "Sam Altman, bericht op X, 23 december 2026 (origineel; gelezen via de weergave bij OfficeChai en MishTalk)",
+      "url": "https://x.com/sama/status/2135841878721589325"
+     },
+     {
+      "titel": "OpenAI (Altman, Brockman), People must remain in control of the future, 30 november 2026",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+     },
+     {
+      "titel": "OfficeChai, weergave en analyse van het bericht, 23 december 2026",
+      "url": "https://officechai.com/ai/in-urgent-moment-for-ai-sam-altman-calls-for-federal-ai-agency-that-would-cap-how-smart-ai-can-be-relative-to-people/"
+     },
+     {
+      "titel": "Business Insider via Yahoo, Altman en de reacties, 24 december 2026",
+      "url": "https://www.yahoo.com/news/politics/articles/sam-altman-says-ai-models-160655579.html"
+     },
+     {
+      "titel": "TheWrap, Altman en senator Slotkin, 23 december 2026",
+      "url": "https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/"
+     },
+     {
+      "titel": "Mike Shedlock, MishTalk (kritiek, opinie), 28 december 2026",
+      "url": "https://mishtalk.com/economics/openais-ceo-wants-the-government-to-cap-how-smart-ai-can-get/"
+     },
+     {
+      "titel": "Quartz, voorgeschiedenis van het voorstel, 24 december 2026",
+      "url": "https://qz.com/how-openais-calls-for-ai-oversight-led-to-a-federal-agency-proposal"
+     }
+    ]
+   },
+   {
+    "titel": "Kerncentrales op een plek waar straks te veel stroom is",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "Rijksoverheid via OpenNieuwsbank, kabinet kiest Terneuzen, 11 december 2026",
+      "url": "https://www.opennieuwsbank.nl/rijksoverheid/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales"
+     },
+     {
+      "titel": "Rijksoverheid, letterlijke tekst persconferentie, 11 december 2026",
+      "url": "https://www.rijksoverheid.nl/documenten/2026/12/11/letterlijke-tekst-persconferentie-na-ministerraad-11-december-2026"
+     },
+     {
+      "titel": "Kamerbrief kernenergie, Kamerstuk 32645 nr. 161, 17 oktober 2025 (kosten en financiering)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-32645-161.html"
+     },
+     {
+      "titel": "Binnenlands Bestuur, moeilijk en kostbaar (advies TenneT), 11 december 2026",
+      "url": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/twee-kerncentrales-in-terneuzen-dat-wordt-nog-moeilijk"
+     },
+     {
+      "titel": "Omroep Zeeland, samengevat door Headtopics, waarschuwing TenneT, 13 december 2026",
+      "url": "https://nl.headtopics.com/news/kerncentrales-terneuzen-netbeheerder-tennet-waarschuwt-90698034"
+     },
+     {
+      "titel": "Rijksoverheid, themapagina kernenergie (Borssele), december 2026",
+      "url": "https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/duurzame-energie/kernenergie"
+     },
+     {
+      "titel": "Studio Schumpeter, uitleg nieuwe kerncentrales, 5 augustus 2026",
+      "url": "https://www.studioschumpeter.nl/explainer-komen-er-nieuwe-kerncentrales-in-nederland/"
+     },
+     {
+      "titel": "WISE (organisatie tegen kernenergie), reactie op Terneuzen, 11 december 2026",
+      "url": "https://wisenederland.nl/wise-kerncentrale-terneuzen-te-duur-vertraagd-en-de-stroom-komt-niet-eens-waar-het-nodig-is/"
+     },
+     {
+      "titel": "Statista, kosten en vertraging van Europese kerncentrales",
+      "url": "https://www.statista.com/chart/36138/cost-overruns-and-construction-delays-of-epr-nuclear-reactors-in-europe/"
+     }
+    ]
+   },
+   {
+    "titel": "Het toneelstukje dat Duitsland adopteerde",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "Goethe-Institut, Dinner for One",
+      "url": "https://www.goethe.de/ins/ca/en/m/kul/loe/mag/21453028.html"
+     },
+     {
+      "titel": "Fernsehserien.de, Daniel Teuteberg, Die Dinner for One-Lüge, 29 december 2024",
+      "url": "https://www.fernsehserien.de/news/special/die-dinner-for-one-luege-eine-spurensuche"
+     },
+     {
+      "titel": "dpa via Weather.com, 50 jaar Dinner for One, 31 december 2022 (kijkcijfers van omroep NDR)",
+      "url": "https://weather.com/de-DE/wissen/news/2022-12-31-50-jahre-dinner-for-one-an-silvester-die-geschichte-dahinter"
+     },
+     {
+      "titel": "The New World, Matt Withers, 22 december 2022",
+      "url": "https://www.thenewworld.co.uk/the-british-show-that-let-germany-laugh-again/"
+     },
+     {
+      "titel": "The Spectator, Katja Hoyer, 31 december 2024",
+      "url": "https://spectator.com/article/why-germans-love-dinner-for-one/"
+     },
+     {
+      "titel": "Wikipedia, Dinner for One (tradities per land)",
+      "url": "https://en.wikipedia.org/wiki/Dinner_for_One"
+     },
+     {
+      "titel": "Gründerfreunde, uitzendtijden 2026, 27 december 2026",
+      "url": "https://gruenderfreunde.de/dinner-for-one-2026-sendezeiten/"
+     }
+    ]
+   }
+  ],
+  "seconden": 894,
+  "bytes": 7150015,
+  "gepubliceerd": "2026-12-29T06:00:13+01:00"
+ },
+ {
   "datum": "2026-12-28",
   "titel": "Goud, het geheim van de paling en kluis 212 (verhaal)",
   "samenvatting": "Na het nieuws: waarom goud dit jaar flink daalde terwijl centrale banken het bleven kopen, en waarom nog niemand heeft gezien hoe een paling zich voortplant. Tot slot een verzonnen verhaal over een stationskluis die niemand mag openen.",
