@@ -13,7 +13,7 @@ on:
         type: string
 run-name: Stem ${{ inputs.kenmerk }}
 permissions:
-  contents: read
+  contents: write
 concurrency: stem
 jobs:
   spreek:
@@ -28,9 +28,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPDRACHT: ${{ inputs.opdracht }}
         run: python3 stem.py uit
-      - uses: actions/upload-artifact@v4
+      # Zet het resultaat bij de vaste release "stem" (steeds overschreven), waar de podcasttaak het ophaalt.
+      - name: Klaarzetten
         if: always()
-        with:
-          name: stem
-          path: uit/
-          retention-days: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          echo "$GITHUB_RUN_ID" > uit/run_id.txt
+          (cd uit && zip -q ../stem.zip *)
+          gh release view stem >/dev/null 2>&1 || gh release create stem --prerelease --title "Stemopname (tijdelijk)" --notes "Laatste ruwe stemopname voor de podcast. Wordt steeds overschreven."
+          gh release upload stem stem.zip --clobber
