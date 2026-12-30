@@ -1,5 +1,183 @@
 [
  {
+  "datum": "2026-12-30",
+  "titel": "Het slot op bitcoin, de chimpanseeoorlog en de dag die niet bestond",
+  "samenvatting": "Waarom een waarschuwing over versleuteling de bitcoinkoers in drie dagen met een kwart liet zakken, hoe een groep chimpansees in Oeganda uit elkaar viel en waarom Samoa ooit 30 december oversloeg. Met eerst het nieuws: problemen bij banken, Cuba, Oekraïne en een beursrecord.",
+  "stukken": [
+   {
+    "titel": "Het nieuws van 29 december",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "Ghacks: beveiligingsincident BNG Bank, 29 december 2026",
+      "url": "https://www.ghacks.net/nl/2026/12/29/bng-bank-beveiligingsincident-uitkeringen/"
+     },
+     {
+      "titel": "ANP via ZeelandNet: NCSC over de bankproblemen, 29 december 2026",
+      "url": "https://www.zeelandnet.nl/nieuws/ncsc-niet-duidelijk-of-bankproblemen-met-elkaar-verband-houden-ANP291226080"
+     },
+     {
+      "titel": "ICT Magazine: meerdere banken getroffen, 29 december 2026",
+      "url": "https://www.ictmagazine.nl/nieuws/drie-banken-getroffen-door-cyberincidenten/"
+     },
+     {
+      "titel": "NOS: kritiek in de VN-Veiligheidsraad op de aanval op Cuba, 29 december 2026",
+      "url": "https://nos.nl/artikel/2645795-ook-bij-spoedvergadering-vn-veiligheidsraad-kritiek-op-amerikaanse-aanval-op-cuba"
+     },
+     {
+      "titel": "Yahoo News: liveblog aanval op Cuba, 28 december 2026",
+      "url": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html"
+     },
+     {
+      "titel": "Bytes Europe: Zelensky waarschuwt voor aanval, 29 december 2026",
+      "url": "https://www.byteseu.com/2614845/"
+     },
+     {
+      "titel": "Business AM: aanval verwacht voor nieuwjaarsbestand, 28 december 2026",
+      "url": "https://businessam.be/zelensky-waarschuwt-voor-nieuwe-grootschalige-russische-aanval-op-oekraine-voor-nieuwjaar"
+     },
+     {
+      "titel": "ANP via ZeelandNet: AEX op hoogste slotstand ooit, 29 december 2026",
+      "url": "https://www.zeelandnet.nl/nieuws/oliebedrijven-stuwen-aex-naar-hoogste-slotstand-ooit"
+     },
+     {
+      "titel": "Crypto Insiders: slotstand AEX, 29 december 2026",
+      "url": "https://www.crypto-insiders.nl/nieuws/aandelen/aex-sluit-op-hoogste-stand-ooit-na-winst-voor-olieaandelen/"
+     },
+     {
+      "titel": "AP via Yahoo Finance: Wall Street, 29 december 2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+     },
+     {
+      "titel": "Reuters via Kitco: olieprijs en Hormuz, 29 december 2026",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-29/oil-prices-steady-though-hormuz-tanker-attacks-revive-supply-concerns"
+     },
+     {
+      "titel": "Reuters via The Star: olieprijs en Hormuz, 29 december 2026",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/29/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern"
+     },
+     {
+      "titel": "Blik op Nieuws: weer tijdens de jaarwisseling, 29 december 2026",
+      "url": "https://www.blikopnieuws.nl/nieuws/311930/jaarwisseling-met-enkele-buien-en-een-frisse-wind.html"
+     }
+    ]
+   },
+   {
+    "titel": "Het slot op bitcoin",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "NSA, ONCD en CISA: gezamenlijke verklaring, 2 december 2026 (primaire bron)",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+     },
+     {
+      "titel": "Anthropic en OpenAI: gezamenlijke verklaring, 5 december 2026 (primaire bron)",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+     },
+     {
+      "titel": "Google Quantum AI e.a.: schatting voor het kraken van elliptische krommen, arXiv, maart 2026 (voorpublicatie)",
+      "url": "https://arxiv.org/abs/2603.28846"
+     },
+     {
+      "titel": "Gershteyn en Alber: Quantum Horizon, arXiv, juni 2026 (voorpublicatie)",
+      "url": "https://arxiv.org/html/2606.14484v1"
+     },
+     {
+      "titel": "Inside Privacy (Covington): oproep van de Amerikaanse overheid, 23 december 2026",
+      "url": "https://www.insideprivacy.com/cybersecurity-2/u-s-government-cybersecurity-agencies-urge-accelerated-transition-to-post-quantum-cryptography-amid-advances-in-artificial-intelligence/"
+     },
+     {
+      "titel": "Precursor Security: liveblog, met de melding van The New York Times, december 2026",
+      "url": "https://www.precursorsecurity.com/blog/ai-cryptography-discoveries-post-quantum-live-updates"
+     },
+     {
+      "titel": "The Quantum Insider: drie studies in drie maanden, 31 maart 2026",
+      "url": "https://thequantuminsider.com/2026/03/31/q-day-just-got-closer-three-papers-in-three-months-are-rewriting-the-quantum-threat-timeline/"
+     },
+     {
+      "titel": "The Motley Fool: waarschuwing NSA en bitcoin, 11 december 2026",
+      "url": "https://www.fool.com/investing/2026/12/11/the-nsa-issued-a-big-quantum-warning-here-s-what-it-means-for-bitcoin-in-2027/"
+     },
+     {
+      "titel": "Longbridge: jaaroverzicht cryptomunten, 25 december 2026",
+      "url": "https://longbridge.com/en/news/309747367"
+     },
+     {
+      "titel": "DailyForex: bitcoin in 2026 in zes grafieken, 28 december 2026",
+      "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/bitcoin-forecast-28-december-2026/253234"
+     },
+     {
+      "titel": "Bitcoin.com News: uitstroom uit bitcoinfondsen, 26 december 2026",
+      "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-2026-record-outflows-first-losing-year/"
+     },
+     {
+      "titel": "Forbes: het slechtste bitcoinjaar sinds 2022, 22 december 2026",
+      "url": "https://www.forbes.com/sites/murtuza-merchant/2026/12/22/bitcoins-worst-year-since-2022-what-holders-face-in-2027/"
+     }
+    ]
+   },
+   {
+    "titel": "De chimpansees van Ngogo",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "Sandel e.a.: Lethal conflict after group fission in wild chimpanzees, Science, april 2026 (primaire bron, geraadpleegd via onderstaande artikelen)",
+      "url": "https://doi.org/10.1126/science.adz4944"
+     },
+     {
+      "titel": "Mongabay, 17 april 2026",
+      "url": "https://news.mongabay.com/2026/04/chimp-civil-war-follows-rare-community-split-in-a-ugandan-national-park/"
+     },
+     {
+      "titel": "Live Science, april 2026",
+      "url": "https://www.livescience.com/animals/primates/chimpanzees-in-uganda-are-locked-in-a-deadly-civil-war-after-their-group-split-apart-and-scientists-dont-know-why"
+     },
+     {
+      "titel": "Wikipedia: Ngogo chimpanzee war",
+      "url": "https://en.wikipedia.org/wiki/Ngogo_chimpanzee_war"
+     }
+    ]
+   },
+   {
+    "titel": "De dag die niet bestond: Samoa sloeg 30 december over",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "RNZ (Nieuw-Zeelandse publieke omroep), 30 december 2011",
+      "url": "https://www.rnz.co.nz/international/pacific-news/201742/samoa-to-skip-a-day-tonight"
+     },
+     {
+      "titel": "AFP via The Borneo Post, 30 juni 2011",
+      "url": "https://www.theborneopost.com/2011/06/30/samoa-confirms-dateline-switch/"
+     },
+     {
+      "titel": "Al Jazeera, 30 december 2011",
+      "url": "https://www.aljazeera.com/news/2011/12/30/pacific-islands-lose-a-day-in-dateline-warp"
+     },
+     {
+      "titel": "NZ Herald, december 2011",
+      "url": "https://nzherald.co.nz/world/december-30-2011-the-day-no-one-in-samoa-will-ever-see/LIDCAXKOOVYFGAHDWYUBHRLX6U"
+     },
+     {
+      "titel": "EarthSky: 30 december 2011 geschrapt",
+      "url": "https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/"
+     },
+     {
+      "titel": "Wikipedia: International Date Line",
+      "url": "https://en.wikipedia.org/wiki/International_Date_Line"
+     },
+     {
+      "titel": "Encyclopedia of Seventh-day Adventists: David Tasker, 13 april 2021 (kerkelijke bron)",
+      "url": "https://encyclopedia.adventist.org/article?highlight=COOKING%7CON%7CSABBATH&id=7FLK"
+     }
+    ]
+   }
+  ],
+  "seconden": 999,
+  "bytes": 7991771,
+  "gepubliceerd": "2026-12-30T05:37:50+01:00"
+ },
+ {
   "datum": "2026-12-29",
   "titel": "Een grens aan slimme AI (opinie), twee kerncentrales in Zeeland en Dinner for One",
   "samenvatting": "Na het nieuws, met de Amerikaanse aanval op Cuba: waarom de topman van OpenAI een plafond wil voor hoe slim AI mag worden (opiniestuk van Sam Altman, met kritiek), en waarom stroom afvoeren het lastigste probleem is van de geplande kerncentrales in Terneuzen. Tot slot: hoe een onbekend Engels toneelstukje een Duitse oudejaarstraditie werd.",
