@@ -1,5 +1,150 @@
 [
  {
+  "datum": "2027-01-02",
+  "titel": "Waarom je telefoon duurder wordt, goede voornemens en De vierde verdieping (verhaal)",
+  "samenvatting": "AI-datacenters kopen de geheugenchips op, en daardoor worden telefoons en laptops fors duurder: hoe werkt dat, en wanneer houdt het op? Verder: wat onderzoek zegt over goede voornemens, en een verzonnen verhaal over een lift die elke nacht uit zichzelf naar de vierde gaat. Met eerst het nieuws van afgelopen nacht.",
+  "stukken": [
+   {
+    "titel": "Het nieuws van 1 en 2 januari",
+    "soort": "nieuws",
+    "bronnen": [
+     {
+      "titel": "NOS: VS en Israël vallen opnieuw Iran aan, 2 januari 2027",
+      "url": "https://nos.nl/artikel/2646137-vs-en-israel-vallen-opnieuw-iran-aan-explosies-op-meerdere-plekken"
+     },
+     {
+      "titel": "NOS: liveblog aanval op Iran, 2 januari 2027",
+      "url": "https://nos.nl/liveblog/2646138-trump-aanval-zeer-succesvol-iran-dreigt-hard-terug-te-slaan"
+     },
+     {
+      "titel": "ABC News Australië: liveblog aanvallen op Iran, 2 januari 2027",
+      "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+     },
+     {
+      "titel": "CBS News: live updates Iran, 1 januari 2027",
+      "url": "https://cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran"
+     },
+     {
+      "titel": "Gulf News: lot van Khamenei onbekend, 2 januari 2027",
+      "url": "https://gulfnews.com/world/mena/khameneis-fate-unknown-as-us-israel-target-irans-top-leadership-1.500802919"
+     },
+     {
+      "titel": "The National: olie boekt grootste jaarwinst in vijf jaar, 1 januari 2027",
+      "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/"
+     },
+     {
+      "titel": "IntelliNews via Yahoo: olieprijs en dreiging voor de Golf, 2 januari 2027",
+      "url": "https://www.yahoo.com/news/world/articles/iran-expected-target-gulf-oil-010615270.html"
+     },
+     {
+      "titel": "ABC News Australië: bestand en gevangenenruil Oekraïne, 1 januari 2027",
+      "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+     },
+     {
+      "titel": "RFE/RL: beschuldigingen over schending van het bestand, 1 januari 2027",
+      "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html"
+     },
+     {
+      "titel": "Politie: heftige incidenten, minder 112-meldingen, 1 januari 2027",
+      "url": "https://www.politie.nl/nieuws/2029/januari/1/jaarwisseling-2026-2027"
+     },
+     {
+      "titel": "NOS: 2027 ingeluid met feest, incidenten en tóch veel vuurwerk, 1 januari 2027",
+      "url": "https://nos.nl/artikel/2646051-2027-ingeluid-met-feest-incidenten-en-toch-veel-vuurwerk"
+     }
+    ]
+   },
+   {
+    "titel": "Waarom je telefoon duurder wordt: het geheugentekort",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "IDC: Smartphones and PCs Forecast to Drop by Double Digits in 2027, 2 december 2026",
+      "url": "https://www.idc.com/resource-center/blog/smartphones-and-pcs-forecast-to-drop-by-double-digits-in-2027/"
+     },
+     {
+      "titel": "Micron: toelichting bij de kwartaalcijfers, 17 december 2026 (pdf)",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf"
+     },
+     {
+      "titel": "TrendForce: contractprijzen eerste kwartaal 2027, 29 december 2026",
+      "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+     },
+     {
+      "titel": "NOS: laptops, spelcomputers en smartphones veel duurder door AI-datacenters, 11 juli 2026",
+      "url": "https://nos.nl/artikel/2622587-laptops-spelcomputers-en-smartphones-veel-duurder-door-ai-datacenters"
+     },
+     {
+      "titel": "Stock Titan: vijf voorspellingen over het einde van het tekort, 30 december 2026",
+      "url": "https://www.stocktitan.net/articles/when-will-memory-chip-shortage-end-new-plants-2026-2030"
+     },
+     {
+      "titel": "IBM: Dynamic random-access memory, geschiedenis",
+      "url": "https://www.ibm.com/history/dram"
+     },
+     {
+      "titel": "IEEE Spectrum: Thanks for the Memories, 1 mei 2009",
+      "url": "https://spectrum.ieee.org/semiconductors/memory/thanks-for-the-memories"
+     },
+     {
+      "titel": "IEEE Spectrum: Bailouts for Memory Makers, 1 februari 2009",
+      "url": "https://spectrum.ieee.org/bailouts-for-memory-makers"
+     },
+     {
+      "titel": "SemiAnalysis: Memory Mania, 6 februari 2026 (gratis deel)",
+      "url": "https://newsletter.semianalysis.com/p/memory-mania-how-a-once-in-four-decades"
+     },
+     {
+      "titel": "McKinsey: Memory: Are challenges ahead?, 8 maart 2016",
+      "url": "https://www.mckinsey.com/industries/semiconductors/our-insights/memory-are-challenges-ahead"
+     }
+    ]
+   },
+   {
+    "titel": "Goede voornemens: niet het volhouden, maar het terugkomen",
+    "soort": "feitelijk",
+    "bronnen": [
+     {
+      "titel": "Singh e.a.: Time to Form a Habit, Healthcare, december 2024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11641623/"
+     },
+     {
+      "titel": "Oscarsson e.a.: A large-scale experiment on New Year's resolutions, PLOS ONE, december 2020",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725288/"
+     },
+     {
+      "titel": "Gardner, Lally en Wardle: Making health habitual, British Journal of General Practice, 2012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/"
+     },
+     {
+      "titel": "UCL: How long does it take to form a habit?, 4 augustus 2009",
+      "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit"
+     },
+     {
+      "titel": "UCL: Busting the 21 days habit formation myth, 29 juni 2012",
+      "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29"
+     },
+     {
+      "titel": "Milkman e.a.: Megastudies improve the impact of applied behavioural science, Nature, december 2021",
+      "url": "https://authors.library.caltech.edu/records/mys88-cc756"
+     },
+     {
+      "titel": "Penn Today: best ways to boost workout habits, 7 januari 2022",
+      "url": "https://penntoday.upenn.edu/news/wharton-study-best-ways-boost-workout-habits"
+     }
+    ]
+   },
+   {
+    "titel": "De vierde verdieping (verhaal)",
+    "soort": "verzonnen verhaal",
+    "bronnen": []
+   }
+  ],
+  "seconden": 1090,
+  "bytes": 8723008,
+  "gepubliceerd": "2027-01-02T05:09:55+01:00"
+ },
+ {
   "datum": "2027-01-01",
   "titel": "25 jaar euro, vallende sterren van een verdwenen sterrenbeeld en de beer die vrijkwam",
   "samenvatting": "Waarom bijna iedereen denkt dat de euro alles duurder maakte, en wat de cijfers zeggen. Verder: een zwerm vallende sterren in de nacht van 3 op 4 januari die naar een geschrapt sterrenbeeld heet, en Winnie de Poeh die vannacht rechtenvrij werd. Met eerst het nieuws van oudjaarsdag.",
